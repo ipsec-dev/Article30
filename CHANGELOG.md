@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.20](https://github.com/ipsec-dev/Article30/compare/v1.1.19...v1.1.20) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** bump the npm group with 25 updates ([#199](https://github.com/ipsec-dev/Article30/issues/199)) ([d0992bb](https://github.com/ipsec-dev/Article30/commit/d0992bb17b2b791f0b3e7e2bfafe775b7ccf0bca))
+
 ## [1.1.19](https://github.com/ipsec-dev/Article30/compare/v1.1.18...v1.1.19) (2026-11-22)
 
 
