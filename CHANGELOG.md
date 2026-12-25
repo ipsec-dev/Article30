@@ -6,8 +6,8 @@
 ### Bug Fixes
 
 * **deps:** bump the npm group with 25 updates ([#199](https://github.com/ipsec-dev/Article30/issues/199)) ([61a2498](https://github.com/ipsec-dev/Article30/commit/61a24982a20d57ca51375c388bbdf2397a0c44da))
-* **deps:** clear fixable high audit advisories ([#201](https://github.com/ipsec-dev/Article30/issues/201)) ([7815c88](https://github.com/ipsec-dev/Article30/commit/7815c88bc9ce1e45d5e74ab75ef1d181fe903efc))
-
+* **deps:** override cross-spawn to 7.1.x for GHSA-w3gc-668g-rf8f ([#201](https://github.com/ipsec-dev/Article30/issues/201)) ([7815c88](https://github.com/ipsec-dev/Article30/commit/7815c88bc9ce1e45d5e74ab75ef1d181fe903efc))
+* **deps:** bump mysql2 to 3.27.0 and domutils to 4.1.2 ([#201](https://github.com/ipsec-dev/Article30/issues/201)) ([7815c88](https://github.com/ipsec-dev/Article30/commit/7815c88bc9ce1e45d5e74ab75ef1d181fe903efc))
 
 ### Maintenance & Dependencies
 
