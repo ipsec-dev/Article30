@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.1.20](https://github.com/ipsec-dev/Article30/compare/v1.1.19...v1.1.20) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** bump the npm group with 25 updates ([#199](https://github.com/ipsec-dev/Article30/issues/199)) ([61a2498](https://github.com/ipsec-dev/Article30/commit/61a24982a20d57ca51375c388bbdf2397a0c44da))
+* **deps:** override cross-spawn to 7.1.x for GHSA-w3gc-668g-rf8f ([#201](https://github.com/ipsec-dev/Article30/issues/201)) ([7815c88](https://github.com/ipsec-dev/Article30/commit/7815c88bc9ce1e45d5e74ab75ef1d181fe903efc))
+* **deps:** bump mysql2 to 3.27.0 and domutils to 4.1.2 ([#201](https://github.com/ipsec-dev/Article30/issues/201)) ([7815c88](https://github.com/ipsec-dev/Article30/commit/7815c88bc9ce1e45d5e74ab75ef1d181fe903efc))
+
+### Maintenance & Dependencies
+
+* **ci:** bump sigstore/cosign-installer ([#198](https://github.com/ipsec-dev/Article30/issues/198)) ([7f9dfa0](https://github.com/ipsec-dev/Article30/commit/7f9dfa0510619cda5f33b9d44be60566657bed57))
+* **deps-dev:** bump openapi-typescript-codegen from 0.31.0 to 0.32.0 ([#203](https://github.com/ipsec-dev/Article30/issues/203)) ([90946a3](https://github.com/ipsec-dev/Article30/commit/90946a36e2c9faf273fd0596cb9b1b14688762b2))
+
 ## [1.1.19](https://github.com/ipsec-dev/Article30/compare/v1.1.18...v1.1.19) (2026-11-22)
 
 
